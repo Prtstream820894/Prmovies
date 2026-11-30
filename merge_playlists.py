@@ -14,6 +14,7 @@ playlist_urls = [
     "https://github.com/Prtstream820894/Family-movies-prmovies/raw/refs/heads/main/playlist.m3u",
     "https://raw.githubusercontent.com/Prtstream820894/Fantasy-movies/refs/heads/main/playlist.m3u",
     "https://github.com/PRTSTREAM/Horror-movies-/raw/refs/heads/main/playlist.m3u",
+    "https://raw.githubusercontent.com/Prtstream820894/genre-animation-/refs/heads/main/playlist.m3u",
     "https://github.com/PRTSTREAM/History-movies-/raw/refs/heads/main/playlist.m3u",
     "https://github.com/PRTSTREAM/Romances-movie/raw/refs/heads/main/playlist.m3u",
     "https://raw.githubusercontent.com/PRTSTREAM/Advantures-movies/refs/heads/main/playlist.m3u",
