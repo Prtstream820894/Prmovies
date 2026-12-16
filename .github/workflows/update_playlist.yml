@@ -2,13 +2,15 @@ name: Auto Update Playlist
 
 on:
   schedule:
-    # Din mein 4 baar run hoga (Har 6 ghante par: 00:00, 06:00, 12:00, 18:00 UTC)
-    - cron: '0 */6 * * *'
+    # Har 2 ghante par run hoga (00:00, 02:00, 04:00, ... UTC)
+    - cron: '0 */2 * * *'
   workflow_dispatch: # Aap ise manually bhi GitHub action tab se run kar sakte hain
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
