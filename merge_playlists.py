@@ -1,4 +1,3 @@
-
 import urllib.request
 import urllib.parse
 import json
@@ -7,7 +6,7 @@ import json
 OWNER = "PRTSTREAM"
 REPO = "prt-m3u-playlists"
 BRANCH = "main"
-FOLDER = "playlists"
+FOLDER = "Playlist2"
 
 API_URL = (
     f"https://api.github.com/repos/{OWNER}/{REPO}"
